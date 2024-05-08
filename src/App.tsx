@@ -8,6 +8,7 @@ import TopicsList from "./components/TopTopics";
 import TrendsList from "./components/TrendList";
 import { BlogProvider } from "./shared/BlogContext";
 import { Blog } from "./types";
+import { IoMdAddCircle } from "react-icons/io";
 
 const App = () => {
   return (
