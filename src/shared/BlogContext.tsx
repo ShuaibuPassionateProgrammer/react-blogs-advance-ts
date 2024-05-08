@@ -39,4 +39,5 @@ export const useBlogs = () => {
     if (!context) {
         throw new Error("useBlogs must be used within a BlogProvider");
     }
+    return context;
 };
