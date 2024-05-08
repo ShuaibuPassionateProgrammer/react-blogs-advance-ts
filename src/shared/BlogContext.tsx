@@ -8,6 +8,8 @@ interface BlogContextType {
     deleteBlog: (id: number) => void;
 }
 
+const BlogContext = createContext<BlogContextType | undefined>(undefined);
+
 const BlogContext = () => {
     return (
         <>Blog Context</>
