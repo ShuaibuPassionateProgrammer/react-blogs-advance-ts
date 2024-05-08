@@ -11,6 +11,8 @@ import { Blog } from "./types";
 import { IoMdAddCircle } from "react-icons/io";
 
 const App = () => {
+  const [isModalOpen, setModalOpen] = useState(false);
+
   return (
     <>
       <h1>React Blogs Advance TypeScript</h1>
