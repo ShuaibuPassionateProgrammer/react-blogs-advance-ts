@@ -9,11 +9,3 @@ interface BlogContextType {
 }
 
 const BlogContext = createContext<BlogContextType | undefined>(undefined);
-
-const BlogContext = () => {
-    return (
-        <>Blog Context</>
-    );
-};
-
-export default BlogContext;
