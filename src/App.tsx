@@ -5,6 +5,7 @@ import Modal from "./components/Modal";
 import Navigation from "./components/Navigation";
 import PeopleToFollow from "./components/PeopleToFollow";
 import TopicsList from "./components/TopTopics";
+import TrendsList from "./components/TrendList";
 
 const App = () => {
   return (
