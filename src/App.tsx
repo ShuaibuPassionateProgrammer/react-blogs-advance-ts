@@ -12,3 +12,5 @@ import { IoMdAddCircle } from "react-icons/io";
 
 
 const App = () => {};
+
+export default App;
