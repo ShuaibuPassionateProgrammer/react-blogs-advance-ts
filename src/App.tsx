@@ -30,7 +30,9 @@ const App = () => {
         <Navigation />
 
         <div className="flex justify-center">
-          <div className="mx-auto p-6"></div>
+          <div className="mx-auto p-6">
+            <div></div>
+          </div>
         </div>
       </BlogProvider>
     </div>
