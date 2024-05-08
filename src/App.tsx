@@ -31,7 +31,12 @@ const App = () => {
 
         <div className="flex justify-center">
           <div className="mx-auto p-6">
-            <div></div>
+            <div>
+              <button
+                onClick={openModalForNewBlog}
+                className="ml-[7rem] bg-black flex justify-center items-center text-white px-4 py-2 rounded mb-4"
+              ></button>
+            </div>
           </div>
         </div>
       </BlogProvider>
