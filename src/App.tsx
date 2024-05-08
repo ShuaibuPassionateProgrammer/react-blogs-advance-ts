@@ -29,6 +29,30 @@ const App = () => {
     <div>
       <BlogProvider>
         <Navigation />
+
+        <div className="flex justify-center">
+          <div className="mx-auto p-6">
+            <div>
+              <button
+                onClick={handleNewBlogClick}
+                className="ml-[7rem] bg-black flex justify-center items-center text-white px-4 py-2 rounded mb-4"
+              >
+                Add New Blog
+                <IoMdAddCircle className="ml-2" />
+              </button>
+
+              <ArticleList onEdit={handleEditBlog} />
+
+              {isModalOpen && (
+                <Modal onClose={() => setIsModalOpen(false)}>
+                  <BlogForm
+                    existingBlog={editingBlog}
+                    onClose={() => setIsModalOpen(false)}
+                  />
+                </Modal>
+              )}
+            </div>
+          </div>
       </BlogProvider>
     </div>
   );
