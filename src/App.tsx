@@ -54,6 +54,7 @@ const App = () => {
           <div className="w-[30%]">
             <PeopleToFollow />
             <TrendsList />
+            <TopicsList />
           </div>
         </div>
       </BlogProvider>
