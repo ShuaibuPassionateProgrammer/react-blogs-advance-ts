@@ -41,7 +41,12 @@ const App = () => {
 
               <ArticleList onEdit={openModalForEdit} />
               {isModalOpen && (
-                <Modal onClose={() => setModalOpen(false)}></Modal>
+                <Modal onClose={() => setModalOpen(false)}>
+                  <BlogForm
+                    existingBlog={editingBlog}
+                    onClose={() => setModalOpen(false)}
+                  />
+                </Modal>
               )}
             </div>
           </div>
