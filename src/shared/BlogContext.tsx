@@ -8,3 +8,6 @@ interface BlogContextType {
   updateBlog: (blog: Blog) => void;
   deleteBlog: (id: number) => void;
 }
+
+// Create the context with an initial undefined value
+const BlogContext = createContext<BlogContextType | undefined>(undefined);
