@@ -24,6 +24,14 @@ const App = () => {
     setEditingBlog(blog);
     setIsModalOpen(true);
   };
+
+  return (
+    <div>
+      <BlogProvider>
+        <Navigation />
+      </BlogProvider>
+    </div>
+  );
 };
 
 export default App;
