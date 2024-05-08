@@ -33,3 +33,5 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({
         </BlogContext.Provider>
     );
 };
+
+export const useBlogs = () => {};
