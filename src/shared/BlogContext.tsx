@@ -1,7 +1,9 @@
 import { createContext, useState, useContext } from "react";
 import { Blog } from "../types";
 
-interface BlogContextType {}
+interface BlogContextType {
+    blogs: Blog[];
+}
 
 const BlogContext = () => {
     return (
