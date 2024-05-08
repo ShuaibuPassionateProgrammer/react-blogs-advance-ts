@@ -28,6 +28,8 @@ const App = () => {
     <div>
       <BlogProvider>
         <Navigation />
+
+        <div className="flex justify-center"></div>
       </BlogProvider>
     </div>
   );
