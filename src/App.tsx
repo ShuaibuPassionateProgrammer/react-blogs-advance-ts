@@ -12,6 +12,7 @@ import { IoMdAddCircle } from "react-icons/io";
 
 const App = () => {
   const [isModalOpen, setModalOpen] = useState(false);
+  const [editingBlog, setEditingBlog] = useState<Blog | null>(null);
 
   return (
     <>
