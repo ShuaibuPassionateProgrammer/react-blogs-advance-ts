@@ -52,6 +52,12 @@ const App = () => {
                 </Modal>
               )}
             </div>
+
+            <div className="w-[30%]">
+              <PeopleToFollow />
+              <TrendsList />
+              <TopicsList />
+            </div>
           </div>
       </BlogProvider>
     </div>
