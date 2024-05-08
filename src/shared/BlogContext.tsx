@@ -5,6 +5,7 @@ interface BlogContextType {
     blogs: Blog[];
     addBlog: (blog: Blog) => void;
     updateBlog: (blog: Blog) => void;
+    deleteBlog: (id: number) => void;
 }
 
 const BlogContext = () => {
