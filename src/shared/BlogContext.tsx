@@ -1,2 +1,10 @@
 import { createContext, useState, useContext } from "react";
 import { Blog } from "../types";
+
+// Define the shape of the context
+interface BlogContextType {
+  blogs: Blog[];
+  addBlog: (blog: Blog) => void;
+  updateBlog: (blog: Blog) => void;
+  deleteBlog: (id: number) => void;
+}
