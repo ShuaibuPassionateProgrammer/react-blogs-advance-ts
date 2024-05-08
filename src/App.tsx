@@ -7,6 +7,7 @@ import PeopleToFollow from "./components/PeopleToFollow";
 import TopicsList from "./components/TopTopics";
 import TrendsList from "./components/TrendList";
 import { BlogProvider } from "./shared/BlogContext";
+import { Blog } from "./types";
 
 const App = () => {
   return (
