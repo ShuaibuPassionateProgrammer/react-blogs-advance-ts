@@ -14,7 +14,9 @@ const App = () => {
   const [isModalOpen, setModalOpen] = useState(false);
   const [editingBlog, setEditingBlog] = useState<Blog | null>(null);
 
-  const openModalForNewBlog = () => {};
+  const openModalForNewBlog = () => {
+    setEditingBlog(null);
+  };
 
   return (
     <>
