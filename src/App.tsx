@@ -25,9 +25,11 @@ const App = () => {
   };
 
   return (
-    <>
-      <h1>React Blogs Advance TypeScript</h1>
-    </>
+    <div>
+      <BlogProvider>
+        
+      </BlogProvider>
+    </div>
   );
 };
 
