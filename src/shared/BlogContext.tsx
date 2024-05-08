@@ -17,6 +17,14 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const [blogs, setBlogs] = useState<Blog[]>([]);
 
     const addBlog = (blog: Blog) => {
-    setBlogs((prevBlogs) => [...prevBlogs, blog]);
+        setBlogs((prevBlogs) => [...prevBlogs, blog]);
+    };
+
+  const updateBlog = (updatedBlog: Blog) => {
+    setBlogs((prevBlogs) =>
+      prevBlogs.map((blog) =>
+        blog.id === updatedBlog.id ? updatedBlog : blog
+      )
+    );
   };
 };
