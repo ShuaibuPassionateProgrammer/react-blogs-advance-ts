@@ -14,6 +14,8 @@ const App = () => {
   const [isModalOpen, setModalOpen] = useState(false);
   const [editingBlog, setEditingBlog] = useState<Blog | null>(null);
 
+  const openModalForNewBlog = () => {};
+
   return (
     <>
       <h1>React Blogs Advance TypeScript</h1>
