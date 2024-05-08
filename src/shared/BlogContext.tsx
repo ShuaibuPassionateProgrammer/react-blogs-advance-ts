@@ -4,6 +4,7 @@ import { Blog } from "../types";
 interface BlogContextType {
     blogs: Blog[];
     addBlog: (blog: Blog) => void;
+    updateBlog: (blog: Blog) => void;
 }
 
 const BlogContext = () => {
