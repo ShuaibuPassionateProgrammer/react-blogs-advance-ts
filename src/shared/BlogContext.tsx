@@ -15,4 +15,8 @@ const BlogContext = createContext<BlogContextType | undefined>(undefined);
 // Provider component
 export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
     const [blogs, setBlogs] = useState<Blog[]>([]);
+
+    const addBlog = (blog: Blog) => {
+    setBlogs((prevBlogs) => [...prevBlogs, blog]);
+  };
 };
