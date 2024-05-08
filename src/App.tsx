@@ -27,7 +27,7 @@ const App = () => {
   return (
     <div>
       <BlogProvider>
-        
+        <Navigation />
       </BlogProvider>
     </div>
   );
