@@ -31,4 +31,10 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const deleteBlog = (id: number) => {
     setBlogs((prevBlogs) => prevBlogs.filter((blog) => blog.id !== id));
   };
+
+  return (
+    <BlogContext.Provider value={{ blogs, addBlog, updateBlog, deleteBlog }}>
+      {children}
+    </BlogContext.Provider>
+  );
 };
