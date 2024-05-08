@@ -11,3 +11,6 @@ interface BlogContextType {
 
 // Create the context with an initial undefined value
 const BlogContext = createContext<BlogContextType | undefined>(undefined);
+
+// Provider component
+export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {};
