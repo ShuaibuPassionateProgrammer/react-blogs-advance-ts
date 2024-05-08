@@ -19,6 +19,11 @@ const App = () => {
     setEditingBlog(null);
     setIsModalOpen(true);
   };
+
+  const handleEditBlog = (blog: Blog) => {
+    setEditingBlog(blog);
+    setIsModalOpen(true);
+  };
 };
 
 export default App;
