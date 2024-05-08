@@ -16,6 +16,7 @@ const App = () => {
 
   const openModalForNewBlog = () => {
     setEditingBlog(null);
+    setModalOpen(true);
   };
 
   return (
