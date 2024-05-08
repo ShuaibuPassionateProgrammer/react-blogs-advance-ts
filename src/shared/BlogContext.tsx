@@ -20,6 +20,8 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({
     };
 
     const updateBlog = (updatedBlog: Blog) => {
-        setBlogs();
+        setBlogs(
+            blogs.map((blog) => (blog.id === updatedBlog.id ? updatedBlog : blog))
+        );
     };
 };
