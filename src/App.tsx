@@ -38,6 +38,8 @@ const App = () => {
               >
                 Add New Blog <IoMdAddCircle className="ml-[.5rem]" />
               </button>
+
+              <ArticleList onEdit={openModalForEdit} />
             </div>
           </div>
         </div>
