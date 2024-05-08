@@ -11,6 +11,9 @@ import { Blog } from "./types";
 import { IoMdAddCircle } from "react-icons/io";
 
 
-const App = () => {};
+const App = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [editingBlog, setEditingBlog] = useState<Blog | null>(null);
+};
 
 export default App;
