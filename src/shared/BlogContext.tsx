@@ -14,9 +14,12 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({
     children,
 }) => {
     const [blogs, setBlogs] = useState<Blog[]>([]);
+
     const addBlog = (blog: Blog) => {
         setBlogs([...blogs, blog]);
     };
 
-    const updateBlog = (updatedBlog: Blog) => {};
+    const updateBlog = (updatedBlog: Blog) => {
+        setBlogs();
+    };
 };
