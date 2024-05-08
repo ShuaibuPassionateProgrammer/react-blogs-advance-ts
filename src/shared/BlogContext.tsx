@@ -38,3 +38,12 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({ children
     </BlogContext.Provider>
   );
 };
+
+// Custom hook to consume the context
+export const useBlogs = () => {
+  const context = useContext(BlogContext);
+  if (!context) {
+    throw new Error("useBlogs must be used within a BlogProvider");
+  }
+  return context;
+};
