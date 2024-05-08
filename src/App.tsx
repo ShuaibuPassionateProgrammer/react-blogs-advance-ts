@@ -19,6 +19,8 @@ const App = () => {
     setModalOpen(true);
   };
 
+  const openModalForEdit = (blog: Blog) => {};
+
   return (
     <>
       <h1>React Blogs Advance TypeScript</h1>
