@@ -21,6 +21,7 @@ const App = () => {
 
   const openModalForEdit = (blog: Blog) => {
     setEditingBlog(blog);
+    setModalOpen(true);
   };
 
   return (
