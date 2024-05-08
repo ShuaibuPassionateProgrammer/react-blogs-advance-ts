@@ -17,4 +17,6 @@ export const BlogProvider: React.FC<{ children: React.ReactNode }> = ({
     const addBlog = (blog: Blog) => {
         setBlogs([...blogs, blog]);
     };
+
+    const updateBlog = (updatedBlog: Blog) => {};
 };
