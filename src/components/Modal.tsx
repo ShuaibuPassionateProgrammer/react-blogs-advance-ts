@@ -18,3 +18,6 @@ const Modal: React.FC<{ children: React.ReactNode; onClose: () => void }> = ({
         </div>
     );
 };
+
+
+export default Modal;
