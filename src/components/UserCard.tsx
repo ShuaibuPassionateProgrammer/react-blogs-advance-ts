@@ -1,23 +1,20 @@
-import UserCard from "./UserCard";
+import { FaUserCircle } from "react-icons/fa";
 
-const peopleToFollow = [
-    { name: "Ibrahim Shuaibu", following: false },
-    { name: "Ibrahim Saudatu", following: true },
-    { name: "Java Programmer", following: false },
-    { name: "Passionate Programmer", following: true },
-];
-
-const PeopleToFollow = () => {
+const UserCard = ({ person }) => {
     return (
-        <div className="bg-white p-4 rounded-lg shadow">
-            <h3 className="font-semibold text-lg mb-4">👥 People to Follow</h3>
-            <div className="space-y-4">
-            {peopleToFollow.map((person, index) => (
-                <UserCard key={index} person={person} />
-            ))}
+        <div className="flex items-center justify-between">
+            <div className="flex items-center">
+                <FaUserCircle className="text-3xl mr-3 text-gray-500" />
+                <span>{person.name}</span>
             </div>
+            <button
+                className={`px-4 py-1 text-sm rounded-full ${
+                    person.following ? "bg-black text-white" : "bg-gray-200 text-gray-700"
+                }`}>
+                {person.following ? "Following" : "Follow"}
+            </button>
         </div>
     );
 };
 
-export default PeopleToFollow;
+export default UserCard;
